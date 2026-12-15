@@ -24,7 +24,7 @@
     <meta property="og:image" content="https://flavioalonso21.github.io/imagenes/banner-616-redes.sociales.jfif">
     <meta property="og:url" content="https://flavioalonso21.github.io">
     <meta name="twitter:card" content="summary">
-    <link rel="canonical" href="https://FlavioAlonso21.github.io">
+    <link rel="canonical" href="https://flavioalonso21.github.io">
 </head>
 <body>
     <header>
@@ -45,7 +45,36 @@
         <img class="imagenentradasdoomsday" src="imagenes/doomwide.webp" alt="imagenentradasdoomsday">
         <div class="caja-doomsday-logo">
             <img class="doomsdaylogo" src="imagenes/avengersdoomsday_logooficial.webp" alt="doomsdaylogo">
-            <p>Preparate para el <span>juicio final</span>.</p>
+            <p>Preparate para el <span>juicio final</span>.
+
+            <div id="cuenta-atras">Cargando...</div>
+
+            <script>
+                const fechaObjetivo = new Date("2026-12-17T15:00:00").getTime();
+                const pantalla = document.getElementById("cuenta-atras");
+
+                function actualizarContador() {
+                const ahora = new Date().getTime();
+                const distancia = fechaObjetivo - ahora;
+
+                if (distancia <= 0) {
+                    clearInterval(intervalo);
+                    pantalla.textContent = "Ya disponible, solo en cines";
+                    return;
+                }
+
+                const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+                const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+                const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+                pantalla.textContent = `${dias}d ${horas}h ${minutos}m ${segundos}s`;
+                }
+
+                actualizarContador();
+                const intervalo = setInterval(actualizarContador, 1000);
+            </script></p>
+
             <p>Consigue ya tus entradas para "Vengadores: Doomsday".</p>
             <div class="fila-botones">
             <a href="https://cineyelmo.com/es/detalle?movie=vengadores-doomsday&utm_source=google&utm_medium=cpc&utm_campaign=search%23vengadores-doomsday%23Estreno&utm_term=avengers%20doomsday%20entradas&utm_id=24322752150&utm_source_platform=Google%20Ads&gad_source=1&gad_campaignid=24322752150&gbraid=0AAAAADuW1CkVoNWW1jtA71bX7kogzvkUy&gclid=Cj0KCQjw3YvXBhCDARIsAKB-ox9jSJRiHyXf3F4Lr9kE9o5vtJD7HtQQkiGU_l_ZJxM5Bv0xhxtzNW4aAt0-EALw_wcB" target="_blank" rel="noopener noreferrer">

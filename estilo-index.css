@@ -169,6 +169,9 @@ div.caja-doomsday-logo p span{
     letter-spacing: 1.5px;
     text-transform: uppercase;
 }
+#cuenta-atras{
+    font-family: Roboto Condensed, sans-serif;
+}
 footer{
     background-color: black;
     margin: 0;
