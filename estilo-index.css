@@ -6,17 +6,21 @@ body{
     color: white;
     overflow-x: hidden;
 }
+/* Barra de navegación, índice. */
 header{
+    width: 100%;
+    margin-top: 0px;
     display: flex;
     box-sizing: border-box;
     background-color: rgba(30, 41, 59, 0.5);
     justify-content: space-between;
     align-items: center;
     padding: 10px 40px;
-    position: fixed;
+
     top: 0;
     left: 0;
-    width: 100%;
+    position: fixed;
+
     z-index: 1000;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -36,19 +40,23 @@ header{
         background: rgba(255, 0, 0, 0.75);
     }
 }
+
 .indice{
     display: flex;
     font-size: 125%;
     gap: 30px;
-    padding: 0 10rem 0 0;
+    padding: 0;
+    margin: 1.5rem 10rem 1.5rem 0;
 }
 .logoindice{
-    padding: 1px 0 0 15.5rem;
+    width: 200px;
+    display: inline-block;
+    margin: 0 0 0 15.5rem;
 }
 li.elementolista{
     margin: 0;
     display: inline-block;
-    text-decoration: none;
+    list-style: none;
     border-radius: 30px;
     padding: 5px 10px;
     cursor: pointer;
@@ -62,6 +70,8 @@ a.elementolista{
     color: white;
     font-family: Questrial;
 }
+/* Final del índice. */
+/* Empieza la web */
 h1{
     font-size: 8rem;
     text-align: center;
@@ -169,10 +179,8 @@ div.caja-doomsday-logo p span{
     letter-spacing: 1.5px;
     text-transform: uppercase;
 }
-#cuenta-atras{
-    font-family: Roboto Condensed, sans-serif;
-}
 footer{
+    width: 100%;
     background-color: black;
     margin: 0;
     padding: 0 0 1px 0;
@@ -209,6 +217,7 @@ div.footer-logo img{
     text-align: center;
 }
 .redes-sociales{
+    width: 100%;
     list-style: none;
     padding: 10px 0 0 0;
     margin: 0 0 3rem 0;
